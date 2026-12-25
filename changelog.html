@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>更新紀錄 · Hotaru</title>
-<meta name="description" content="Hotaru：像紙本手帳的月曆、週曆和便利貼，電腦和手機都能用，資料只存在自己的裝置。">
+<meta name="description" content="Hotaru：像紙本手帳的月曆、週曆和便利貼，電腦和手機都能用，資料存在自己的裝置。">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -17,7 +17,18 @@
 <div class="with-side log">
 <div class="doc"><h1>更新紀錄</h1>
 <p>Hotaru 每一版改了什麼。每一版的檔案在 <a href="https://github.com/cht90845/hotaru/releases">GitHub Releases</a>；App 與電腦版檢查到新版時，也會顯示同樣的內容。</p>
-<section class="release" id="v0.1.1"><h2><a href="https://github.com/cht90845/hotaru/releases/tag/v0.1.1">0.1.1</a> <span class="badge">最新</span></h2>
+<section class="release" id="v0.2.0"><h2><a href="https://github.com/cht90845/hotaru/releases/tag/v0.2.0">0.2.0</a> <span class="badge">最新</span></h2>
+<p class="date">2026-12-25</p>
+<h3>Google 日曆</h3>
+<ul><li>雙向同步改用 Google 的「應用程式密碼」連線，不用再自己建立 Google 用戶端（原本的登入方式已移除）</li><li>可以連多個 Google 帳號；每個日曆有「同步」和「顯示」開關，關掉同步再打開會接回去；帳號的日曆清單可以收合</li><li>同步的 Google 日曆就是一個分類：換分類就會搬到那個日曆，其他分類只留在這台裝置</li><li>修正：同步進行中修改的事項不會被蓋掉；換頁時同步不會中斷；改動沒有送回 Google 的情況</li></ul>
+<h3>月曆與便利貼</h3>
+<ul><li>點事項先看到一張大便利貼，按鉛筆才進編輯頁</li><li>搜尋結果列在搜尋框下面，點了就跳到那天並打開</li><li>時間可以直接打 910、1530；結束日期可以從小月曆選</li><li>分類可以隱藏；便利貼牆的分類排成一列，可以左右滑</li><li>電腦版：滑鼠滾輪在月曆上可以翻月份</li><li>修正：翻過月份或週之後拖便利貼，會跑到別的月份，看起來像消失</li></ul>
+<h3>檔案與垃圾桶</h3>
+<ul><li>可以匯出成 .ics，在別的日曆或另一台 Hotaru 匯入</li><li>垃圾桶可以逐一還原、永久刪除，或全部刪除</li></ul>
+<h3>電腦版</h3>
+<ul><li>修正：按視窗的 ✕ 沒反應；系統匣右鍵選單的中文變成方框；連點兩次會開出兩個</li><li>「關閉視窗時縮到系統匣」移到「一般」設定；設定頁的說明文字變少</li></ul>
+</section>
+<section class="release" id="v0.1.1"><h2>0.1.1</h2>
 <p class="date">2026-12-23</p>
 <ul><li>Google 日曆雙向同步（測試功能：需自行建立 Google 用戶端，尚未用真實帳號驗證）：設定 → 雙向同步，預設關閉；兩邊都改時以後改的為準，被蓋掉的版本留 30 天可還原；可設背景同步</li><li>其他 App 的事項可單向寫到 Google（測試功能，每項各自開關，預設關閉）</li><li>垃圾桶：刪掉的事項留 30 天，可以還原</li><li>事項表單：開始與結束（可跨天）、整天、地點、網站、會議連結、提醒、有格式的備註（編輯／預覽）</li><li>便利貼顯示完整備註、可在便利貼裡捲動；跨天事項在月曆上畫成一條長條</li><li>可選一週從星期一、日或六開始</li><li>手機桌面小工具（Android）：多種月曆和今天的事，淺色深色，可用當月橫幅當背景</li><li>上方分頁列依寬度按比例排列，放不下時搜尋收成 🔍；平板直放不再被截掉</li></ul>
 </section>
@@ -26,10 +37,10 @@
 <p>第一版。</p>
 <ul><li>月曆、週曆、便利貼、專注計時</li><li>事項可以拖到別天，分類有自己的顏色，便利貼可以單獨換色</li><li>週期性事項：每天、平日、每週、每月、每年，每一次可以各自打勾</li><li>每個月的橫幅圖片或整頁背景，可以拖曳、縮放調整位置</li><li>首頁小工具：今天、專注、圖片輪播，可以排序、調整寬度</li><li>匯入 Google 日曆（.ics 或 .zip），或貼上私人網址訂閱（唯讀，每小時更新）</li><li>資料只存在這台裝置，不需要帳號</li><li>電腦版透過 Komyaku 安裝和更新；手機版會自己檢查新版</li></ul>
 </section>
-</div><aside class="side toc"><span class="toc-title">版本</span><a href="#v0.1.1">0.1.1</a><a href="#v0.1.0">0.1.0</a></aside></div>
+</div><aside class="side toc"><span class="toc-title">版本</span><a href="#v0.2.0">0.2.0</a><a href="#v0.1.1">0.1.1</a><a href="#v0.1.0">0.1.0</a></aside></div>
 </main>
 <footer>
-  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/hotaru/releases">所有版本</a> · 目前版本 0.1.1</p>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/hotaru/releases">所有版本</a> · 目前版本 0.2.0</p>
   <p class="fine">Hotaru 是獨立專案，與 Google 沒有關係。</p>
 </footer>
 </body>

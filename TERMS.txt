@@ -14,8 +14,9 @@ Hotaru 使用條款
        本條款不限制你依那些授權所享有的權利。
 
 2. 資料與第三方服務
-   (1) 本軟體的資料只存在你的裝置上，作者不會收集、也無法取得你的資料；備份由你自己負責。
-   (2) 匯入或訂閱 Google 日曆等第三方服務時，你須遵守該服務的條款；本軟體只讀取你提供的網址或檔案。
+   (1) 本軟體的資料存在你的裝置上；你開啟 Google 日曆同步時，所選日曆的事項會送到你自己的 Google 帳號。作者不會收集、也無法取得你的資料；備份由你自己負責。
+   (2) 同步、匯入或訂閱 Google 日曆等第三方服務時，你須遵守該服務的條款；本軟體只使用你提供的帳號、網址或檔案，
+       帳號的密碼只存在你的裝置上。
    (3) 你放進本軟體的圖片與內容，須自行確認有權使用。
 
 3. 禁止的用途
@@ -56,10 +57,12 @@ By using, installing or passing on Hotaru (the Android app and the Windows versi
        notices come with the installers); these terms do not restrict your rights under them.
 
 2. Data and third-party services
-   (1) The Software keeps its data only on your device. The authors do not collect it and cannot reach it; backups
-       are your own responsibility.
-   (2) When you import or subscribe to Google Calendar or another third-party service, you must follow that
-       service's terms; the Software only reads the address or file you give it.
+   (1) The Software keeps its data on your device; when you switch on Google Calendar sync, the items of the calendars
+       you choose are sent to your own Google account. The authors do not collect your data and cannot reach it;
+       backups are your own responsibility.
+   (2) When you sync with, import or subscribe to Google Calendar or another third-party service, you must follow that
+       service's terms; the Software only uses the account, address or file you give it, and keeps the
+       account's password only on your device.
    (3) You are responsible for having the right to use the pictures and content you put into the Software.
 
 3. Prohibited use

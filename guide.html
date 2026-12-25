@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>使用說明 · Hotaru</title>
-<meta name="description" content="Hotaru：像紙本手帳的月曆、週曆和便利貼，電腦和手機都能用，資料只存在自己的裝置。">
+<meta name="description" content="Hotaru：像紙本手帳的月曆、週曆和便利貼，電腦和手機都能用，資料存在自己的裝置。">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="site.css">
 </head>
@@ -17,7 +17,8 @@
 <div class="with-side docs has-outline"><aside class="side"><span class="side-title">使用說明</span><a href="guide.html" class=on>使用說明</a></aside><div class="doc"><h1>使用說明</h1>
 <h2 id="s1">月曆、週曆和便利貼</h2>
 <ul>
-<li>月曆點一下選取那天，右邊（手機在下面）的待辦事項跟著換；點兩下展開那天；格子右上角的 ＋ 新增。</li>
+<li>月曆點一下選取那天，右邊（手機在下面）的待辦事項跟著換；點兩下展開那天；格子右上角的 ＋ 新增。電腦上在月曆上滾動滑鼠可以翻月份。</li>
+<li>點事項會打開一張大便利貼，可以打勾、開地圖、加入會議；按鉛筆才進編輯頁。</li>
 <li>便利貼和事項可以按住拖到別天。週曆每天的事項太多時，在那一天裡面捲動。</li>
 <li>每個事項有分類，分類的顏色就是便利貼的顏色；設定 → 分類 換顏色，裡面的便利貼一起換。</li>
 <li>編輯事項時的「🔁 重複」可以選每天、平日、每週、每月、每年；每一次可以各自打勾，刪除時可以只刪這次或全部。</li>
@@ -30,16 +31,19 @@
 </ul>
 <h2 id="s3">Google 日曆</h2>
 <ul>
-<li>匯入：Google 日曆「設定 → 匯入和匯出 → 匯出」下載 .zip，在 設定 → 匯入檔案 選它。同一個檔案再匯入一次，已經有的會跳過。</li>
+<li>雙向同步（預設關閉）：設定 → 雙向同步，照畫面上的三個步驟，在 Google 產生一組「應用程式密碼」貼上，再勾選要同步的日曆。之後兩邊新增、修改、刪除都會跟著變；兩邊都改時以後改的為準，被蓋掉的版本留 30 天。</li>
+<li>應用程式密碼可以存取你整個 Google 帳號，不只日曆。Hotaru 只用它連 Google 日曆，密碼加密存在你的裝置，登出時刪掉；你隨時可以在 Google 的「應用程式密碼」頁撤銷。</li>
+<li>匯入：Google 日曆「設定 → 匯入和匯出 → 匯出」下載 .zip，在 設定 → 匯入／匯出檔案 選它。同一個檔案再匯入一次，已經有的會跳過。</li>
+<li>匯出：把事項存成一個 .ics，其他日曆或另一台 Hotaru 都能匯入。檔案沒有加密。</li>
 <li>訂閱：Google 日曆「設定 → 要訂閱的日曆 → 整合日曆」複製「iCal 格式的私人網址」，貼在 設定 → 訂閱。每小時讀一次，只讀不改。</li>
 <li>私人網址等於日曆的鑰匙：它只存在你的裝置上，畫面上只顯示網域。</li>
 </ul>
 <h2 id="s4">資料在哪裡</h2>
-<p>所有資料都在一個 hotaru.json 和旁邊的圖片資料夾：Windows 在 <code>%APPDATA%\Hotaru</code>（Komyaku 可以幫你搬移或備份），Android 在 App 自己的儲存空間。不需要帳號，也不會上傳。</p>
+<p>所有資料都在一個 hotaru.json 和旁邊的圖片資料夾：Windows 在 <code>%APPDATA%\Hotaru</code>（Komyaku 可以幫你搬移或備份），Android 在 App 自己的儲存空間。不需要帳號。只有你開啟 Google 同步時，選到的日曆的事項才會送到 Google。</p>
 <nav class="steps"><span></span><span></span></nav></div><aside class="outline"><span class="toc-title">此頁內容</span><a href="#s1">月曆、週曆和便利貼</a><a href="#s2">調整畫面</a><a href="#s3">Google 日曆</a><a href="#s4">資料在哪裡</a></aside></div>
 </main>
 <footer>
-  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/hotaru/releases">所有版本</a> · 目前版本 0.1.1</p>
+  <p><a href="TERMS.txt">使用條款</a> · <a href="https://github.com/cht90845/hotaru/releases">所有版本</a> · 目前版本 0.2.0</p>
   <p class="fine">Hotaru 是獨立專案，與 Google 沒有關係。</p>
 </footer>
 </body>
