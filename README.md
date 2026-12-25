@@ -13,7 +13,7 @@
 
 ## 下載
 
-[![Android](https://img.shields.io/badge/Android-0.2.0-3ddc84?labelColor=27303D&logo=android&logoColor=FFFFFF)](https://github.com/cht90845/hotaru/releases/download/v0.2.0/Hotaru-0.2.0.apk)
+[![Android](https://img.shields.io/badge/Android-0.2.1-3ddc84?labelColor=27303D&logo=android&logoColor=FFFFFF)](https://github.com/cht90845/hotaru/releases/download/v0.2.1/Hotaru-0.2.1.apk)
 [![Windows](https://img.shields.io/badge/Windows-Komyaku-0078d4?labelColor=27303D)](https://cht90845.github.io/komyaku/)
 
 *Android 8.0 以上 · Windows 10／11（64 位元，透過 [Komyaku](https://cht90845.github.io/komyaku/) 安裝與更新）*
